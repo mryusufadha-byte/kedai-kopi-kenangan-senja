@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar HTML</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f5f0e8;
+        margin: 0;
+        padding: 20px;
+      }
+      header {
+        background-color: #4b2e1e;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        border-radius: 8px;
+      }
+      section {
+        background-color: white;
+        margin-top: 20px;
+        padding: 20px;
+        border-radius: 8px;
+      }
+      button {
+        background-color: #c97b3c;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #a85f28;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. Header: bagian atas halaman -->
+    <header>
+      <h1>Halo, Dunia!</h1>
+      <p>Ini halaman HTML pertamaku.</p>
+    </header>
+
+    <!-- 2. Teks: heading, paragraf, bold, italic -->
+    <section>
+      <h2>Teks</h2>
+      <p>Ini paragraf biasa. Ini <b>tebal</b>, ini <i>miring</i>.</p>
+    </section>
+
+    <!-- 3. Daftar -->
+    <section>
+      <h2>Daftar</h2>
+      <ul>
+        <li>Kopi</li>
+        <li>Teh</li>
+        <li>Roti</li>
+      </ul>
+      <ol>
+        <li>Langkah pertama</li>
+        <li>Langkah kedua</li>
+      </ol>
+    </section>
+
+    <!-- 4. Link dan gambar -->
+    <section>
+      <h2>Link dan Gambar</h2>
+      <a href="https://www.google.com" target="_blank">Buka Google</a>
+      <br /><br />
+      <!-- Ganti nama-file.jpg dengan gambar di folder img -->
+      <img src="../img/nama-file.jpg" alt="Deskripsi gambar" width="200" />
+    </section>
+
+    <!-- 5. Tabel -->
+    <section>
+      <h2>Tabel</h2>
+      <table border="1" cellpadding="8">
+        <tr>
+          <th>Menu</th>
+          <th>Harga</th>
+        </tr>
+        <tr>
+          <td>Kopi Susu</td>
+          <td>15.000</td>
+        </tr>
+        <tr>
+          <td>Teh Manis</td>
+          <td>8.000</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- 6. Form -->
+    <section>
+      <h2>Form</h2>
+      <form>
+        <label>Nama:</label><br />
+        <input type="text" placeholder="Tulis namamu" /><br /><br />
+
+        <label>Pilih menu:</label><br />
+        <select>
+          <option>Kopi</option>
+          <option>Teh</option></select
+        ><br /><br />
+
+        <label>Pesan:</label><br />
+        <textarea rows="3" cols="30"></textarea><br /><br />
+
+        <button type="button">Kirim</button>
+      </form>
+    </section>
+
+    <!-- 7. Tombol + JavaScript sederhana -->
+    <section>
+      <h2>Tombol Interaktif</h2>
+      <button onclick="sapa()">Klik aku</button>
+      <p id="hasil"></p>
+    </section>
+
+    <script>
+      function sapa() {
+        document.getElementById('hasil').innerText =
+          'Terima kasih telah mengklik tombol☺️';
+      }
+    </script>
+  </body>
+</html>

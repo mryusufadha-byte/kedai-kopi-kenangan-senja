@@ -15,8 +15,8 @@ document.querySelector('#search-button').onclick = (e) => {
   e.preventDefault();
 };
 
-//Klik di luar sidebar untuk menghilangkan nav
-const hamburger = document.querySelector('#hamburger-menu');
+//Klik di luar elemen
+const hm = document.querySelector('#hamburger-menu');
 
 document.addEventListener('click', function (e) {
   if (!hamburger.contains(e.target) && !navbarNav.contains(e.target)) {
